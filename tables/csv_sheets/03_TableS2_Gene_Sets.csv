@@ -1,0 +1,27 @@
+﻿Category,n_Genes,Genes,Notes_and_Usage
+HOX1-4,12,"HOXA1, HOXA2, HOXA3, HOXA4, HOXB1, HOXB2, HOXB3, HOXB4, HOXC4, HOXD1, HOXD3, HOXD4",Anterior/hindbrain HOX paralogs
+HOX5-8,11,"HOXA5, HOXA6, HOXA7, HOXB5, HOXB6, HOXB7, HOXB8, HOXC5, HOXC6, HOXC8, HOXD8",Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+HOX9-13,16,"HOXA9, HOXA10, HOXA11, HOXA13, HOXB9, HOXB13, HOXC9, HOXC10, HOXC11, HOXC12, HOXC13, HOXD9, HOXD10, HOXD11, HOXD12, HOXD13",Caudal/lumbosacral HOX paralogs
+Canonical neural crest,29,"FOXC1, FOXC2, FOXD3, SOX9, SOX10, TWIST1, TWIST2, ALX1, ALX3, ALX4, MSX1, MSX2, PRRX1, PRRX2, ETS1, TFAP2A, TFAP2B, PAX3, DLX2, DLX5, SIX1, SIX2, EYA1, EYA2, EYA4, CRABP1, NGFR, SNAI1, SNAI2",Reference cranial neural-crest TF panel
+Fetal forebrain,29,"ALX1, SIX2, TFAP2B, EYA4, CRABP1, PTGDS, SLC22A6, SLC22A8, SLC13A3, CHST9, ITGB4, ANXA3, VSIR, SLC26A7, COL8A1, BMPER, MFAP5, ATP1B1, GJB6, BMP3, SERPIND1, NIBAN1, PLAAT3, RAMP1, TNC, PLCL1, ADRA1D, THY1, ZMAT4",Developing human forebrain meninges reference markers
+Canonical mesoderm,24,"TBX1, TBX18, TBX15, TCF15, TCF21, MEOX1, MEOX2, PAX1, PAX9, NKX3-1, NKX3-2, FOXF1, FOXF2, FOXO1, GSC, MESP1, MESP2, OSR1, OSR2, ZIC1, ZIC2, ZIC3, ZIC4, ZIC5",Reference paraxial/head mesoderm TF panel
+Fetal hindbrain non-HOX,25,"MEOX2, CXCL14, IGFBP5, ADAMTSL1, LIMCH1, SEMA3C, CNTN4, IGFBP3, PTPRT, DLGAP2, FMOD, PENK, SLIT3, MT1G, MT1H, CDH18, CNTNAP5, LINGO2, GJB2, COL9A3, TRPM3, CDH4, NRCAM, NEGR1, TAFA1",Developing human hindbrain meninges non-HOX markers
+Fetal hindbrain HOX,8,"HOXA3, HOXB2, HOXB3, HOXA7, MEIS1, MEIS2, HOTAIRM1, HOXB-AS1",Developing human hindbrain HOX-axis markers
+Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),17,"ALX3, UBL4B, ALX4, EMX2, SIX2, TFAP2B, MAB21L1, ALX1, TUBB2B, PLXNC1, CACNA2D3, PPP1R36, LDHC, TKTL1, PRKCG, BTK, KLHL13","Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),36,"HOXB2, HOXA2, HOXB3, IGSF10, SMOC1, HOXA3, CPNE4, RELN, BEX5, BEX1, MT1G, RHCG, CNR1, LRRN3, PTPRT, RGS6, NEGR1, GNG3, ROBO2, STMN2, HOXA1, PAX9, FAM13C, CSMD3, SOX6, MEIS1, PCDH15, PPP2R2B, MT1H, XIRP2, MEIS2, HSPB8, PRUNE2, PCP4, HBZ, SKAP2","Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+Topic 17 (inner and outer dura),13,"MGP, ATP1B1, COL8A1, SLC26A7, BMPER, NPPC, FXYD5, MRLN, SAMD11, ADAMTSL3, MFAP5, KCNJ2, FXYD7",Vinsland et al. (2026) LDA Topic 17 proxy
+Topic 20 (arachnoid and inner-dural barrier),15,"CCN3, TRPM3, NR3C2, CHRM3, ITGBL1, STXBP6, PKP2, CA8, SEMA3D, PVALB, VSIR, ITGB4, TMOD1, CDH1, TNNT2",Vinsland et al. (2026) LDA Topic 20 proxy
+Topic 30 (inner dura),15,"SLC4A4, KCNMA1, SLC26A2, EFEMP1, SLC47A1, ADAMTSL1, LINGO2, FGL2, TLL1, DNASE1L3, SLC26A7, PLXNA4, PPDPFL, NPNT, DIRAS2",Vinsland et al. (2026) LDA Topic 30 proxy
+Topic 4 (choroid plexus / mesenchymal),12,"POSTN, FAM155A, COLEC11, CADM2, IGFBP3, DLK1, CDH18, CYGB, ADH1B, TCF21, COLEC10, GPR158",Vinsland et al. (2026) LDA Topic 4 proxy
+Topics 23/28 (arachnoid/leptomeningeal),15,"SLC13A3, ABI3BP, THBS2, AIFM3, MICAL2, SYTL5, CYP26B1, SLC22A2, PTGDS, SLC22A6, SLC13A4, SLC22A8, RAMP1, LCNL1, TPD52",Vinsland et al. (2026) LDA Topics 23/28 proxy
+Endothelial (bulk 10-gene),10,"PECAM1, CDH5, VWF, CLDN5, KDR, FLT1, ERG, TIE1, TEK, ESAM",Bulk vascular endothelial composition covariate
+Endothelial (Visium 6-gene),6,"PECAM1, VWF, CLDN5, FLT1, CDH5, ENG",Spatial Visium vascular niche module
+Pericyte/VSMC,8,"RGS5, PDGFRB, CSPG4, ACTA2, MYH11, TAGLN, MCAM, NOTCH3",Mural/perivascular covariate
+Macrophage (pure 10-gene),10,"CD68, CD163, CSF1R, AIF1, C1QA, C1QB, C1QC, TYROBP, PTPRC, ITGAM",Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+Macrophage (Visium 6-gene),6,"CD163, CD68, C1QA, C1QB, CSF1R, TYROBP",Spatial Visium myeloid niche module
+T-cell (CD3),2,"CD3D, CD3E",T-lymphocyte composition control (separated from macrophage)
+CNS parenchyma (Visium 6-gene),6,"GFAP, AQP4, MBP, PLP1, SNAP25, SYT1",Spatial Visium adjacent brain cortex/white matter module
+Dura ECM,10,"COL1A1, COL1A2, COL3A1, DCN, LUM, POSTN, PDGFRA, FBLN1, CLEC3B, DPEP1",Fibrous dural extracellular matrix control
+Cell cycle,10,"MKI67, TOP2A, BIRC5, CCNB1, CCNB2, CDC20, AURKA, AURKB, FOXM1, PCNA",Proliferation marker set
+Non-immune methylation proxy,10,"PTPRC, CD3D, CD3E, ITGAM, LCP1, CORO1A, CD14, CD68, TYROBP, AIF1",TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+Neoplastic HOX1–4 (non-vascular),5,"HOXA2, HOXA3, HOXB2, HOXB3, HOXC4",Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)

@@ -1,0 +1,17 @@
+﻿Feature,N_Biopsies,N_Tumors,ICC,CI95_low,CI95_high,Modality,Duplicate_Policy,CI_Method
+ALX3_log2,76,13,0.9133695148160411,0.7482172615340468,0.9497096147546116,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+HOX1_4,76,13,0.691729663390571,0.3625893659718481,0.8381257178923587,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+Canonical_NC,76,13,0.7392028109113031,0.4033624739121561,0.8619150475218993,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+Dura_ECM,76,13,0.8001756857415847,0.583875973758111,0.8783284435069655,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+Macrophage_Pure,76,13,0.9308907067274182,0.821256693242664,0.9605910397937568,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+Tcell_CD3,76,13,0.894668309220462,0.588147250883467,0.9543602328674634,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+Macrophage_Immune_12g,76,13,0.9349089853885528,0.8122881973113039,0.9632580199055921,RNA_76biopsies_13tumors,Exact_76_intracranial,2000_tumor_cluster_bootstrap
+ALX3_Meth,78,11,0.9453570131092325,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+TFAP2A_Meth,78,11,0.865219997763646,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+TFAP2B_Meth,78,11,0.6258217153992411,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+ALX1_Meth,78,11,0.8579837208294968,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+HOX1_4_Meth,78,11,0.9285487619991446,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+HOX5_8_Meth,78,11,0.9586138440332105,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+HOX9_13_Meth,78,11,0.9439350511267367,,,Methylation_78biopsies_11tumors,keep_last (primary),Run-adjusted MixedLM point estimate
+ALX3_Meth_keep_first_sensitivity,78,11,0.9326717936394813,,,Methylation_78biopsies_11tumors,keep_first (sensitivity),Run-adjusted MixedLM point estimate
+Meth_NonImmune_Purity,78,11,0.764328792270622,0.1659537270727336,0.9575139091052973,Methylation_78biopsies_11tumors,keep_last (primary),300_tumor_cluster_bootstrap

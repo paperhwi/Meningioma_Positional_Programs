@@ -1,0 +1,32 @@
+{
+  "package_root": "Meningioma_position_20261126",
+  "top_level_items": [
+    "Meningioma_Position_Manuscript_20261126.docx",
+    "code",
+    "figures",
+    "tables"
+  ],
+  "manuscript": {
+    "docx_path": "Meningioma_position_20261126\\Meningioma_Position_Manuscript_20261126.docx",
+    "docx_bytes": 116142,
+    "references_count": 27,
+    "results_words": 12847,
+    "methods_prose_words": 1496,
+    "total_words": 20579
+  },
+  "figures": {
+    "main_tiff": 9,
+    "main_png": 9,
+    "supp_tiff": 12,
+    "supp_png": 12
+  },
+  "tables": {
+    "xlsx_path": "Meningioma_position_20261126\\tables\\Supplementary_Tables_20261126.xlsx",
+    "xlsx_sheets": 54,
+    "csv_sheets_exported": 54
+  },
+  "code": {
+    "modules": 8,
+    "scripts_staged": 46
+  }
+}

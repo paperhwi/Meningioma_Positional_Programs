@@ -1,0 +1,2 @@
+R 4.3.2 / Bioconductor 3.18: minfi 1.48.0, limma, edgeR, survival, splines, SeuratObject, Matrix
+Python 3.12+: numpy, scipy, pandas, statsmodels, scikit-learn, h5py, matplotlib, Pillow, openpyxl, python-docx
