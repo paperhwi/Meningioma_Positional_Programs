@@ -1,0 +1,361 @@
+﻿Set_ID,Category,Gene_Order,Gene_Symbol,n_Genes_in_Set,Notes_and_Usage
+GS01,HOX1-4,1,HOXA1,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,2,HOXA2,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,3,HOXA3,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,4,HOXA4,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,5,HOXB1,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,6,HOXB2,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,7,HOXB3,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,8,HOXB4,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,9,HOXC4,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,10,HOXD1,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,11,HOXD3,12,Anterior/hindbrain HOX paralogs
+GS01,HOX1-4,12,HOXD4,12,Anterior/hindbrain HOX paralogs
+GS02,HOX5-8,1,HOXA5,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,2,HOXA6,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,3,HOXA7,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,4,HOXB5,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,5,HOXB6,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,6,HOXB7,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,7,HOXB8,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,8,HOXC5,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,9,HOXC6,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,10,HOXC8,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS02,HOX5-8,11,HOXD8,11,Thoracic HOX paralogs (HOX5-8 ABC = 10 genes excluding HOXD8; 94 gene-aligned non-TSS CpGs in GSE212449)
+GS03,HOX9-13,1,HOXA9,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,2,HOXA10,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,3,HOXA11,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,4,HOXA13,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,5,HOXB9,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,6,HOXB13,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,7,HOXC9,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,8,HOXC10,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,9,HOXC11,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,10,HOXC12,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,11,HOXC13,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,12,HOXD9,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,13,HOXD10,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,14,HOXD11,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,15,HOXD12,16,Caudal/lumbosacral HOX paralogs
+GS03,HOX9-13,16,HOXD13,16,Caudal/lumbosacral HOX paralogs
+GS04,Canonical neural crest,1,FOXC1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,2,FOXC2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,3,FOXD3,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,4,SOX9,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,5,SOX10,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,6,TWIST1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,7,TWIST2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,8,ALX1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,9,ALX3,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,10,ALX4,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,11,MSX1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,12,MSX2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,13,PRRX1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,14,PRRX2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,15,ETS1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,16,TFAP2A,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,17,TFAP2B,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,18,PAX3,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,19,DLX2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,20,DLX5,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,21,SIX1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,22,SIX2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,23,EYA1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,24,EYA2,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,25,EYA4,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,26,CRABP1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,27,NGFR,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,28,SNAI1,29,Reference cranial neural-crest TF panel
+GS04,Canonical neural crest,29,SNAI2,29,Reference cranial neural-crest TF panel
+GS05,Fetal forebrain,1,ALX1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,2,SIX2,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,3,TFAP2B,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,4,EYA4,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,5,CRABP1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,6,PTGDS,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,7,SLC22A6,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,8,SLC22A8,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,9,SLC13A3,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,10,CHST9,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,11,ITGB4,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,12,ANXA3,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,13,VSIR,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,14,SLC26A7,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,15,COL8A1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,16,BMPER,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,17,MFAP5,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,18,ATP1B1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,19,GJB6,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,20,BMP3,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,21,SERPIND1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,22,NIBAN1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,23,PLAAT3,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,24,RAMP1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,25,TNC,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,26,PLCL1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,27,ADRA1D,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,28,THY1,29,Developing human forebrain meninges reference markers
+GS05,Fetal forebrain,29,ZMAT4,29,Developing human forebrain meninges reference markers
+GS06,Canonical mesoderm,1,TBX1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,2,TBX18,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,3,TBX15,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,4,TCF15,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,5,TCF21,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,6,MEOX1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,7,MEOX2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,8,PAX1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,9,PAX9,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,10,NKX3-1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,11,NKX3-2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,12,FOXF1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,13,FOXF2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,14,FOXO1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,15,GSC,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,16,MESP1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,17,MESP2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,18,OSR1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,19,OSR2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,20,ZIC1,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,21,ZIC2,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,22,ZIC3,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,23,ZIC4,24,Reference paraxial/head mesoderm TF panel
+GS06,Canonical mesoderm,24,ZIC5,24,Reference paraxial/head mesoderm TF panel
+GS07,Fetal hindbrain non-HOX,1,MEOX2,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,2,CXCL14,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,3,IGFBP5,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,4,ADAMTSL1,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,5,LIMCH1,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,6,SEMA3C,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,7,CNTN4,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,8,IGFBP3,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,9,PTPRT,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,10,DLGAP2,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,11,FMOD,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,12,PENK,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,13,SLIT3,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,14,MT1G,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,15,MT1H,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,16,CDH18,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,17,CNTNAP5,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,18,LINGO2,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,19,GJB2,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,20,COL9A3,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,21,TRPM3,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,22,CDH4,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,23,NRCAM,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,24,NEGR1,25,Developing human hindbrain meninges non-HOX markers
+GS07,Fetal hindbrain non-HOX,25,TAFA1,25,Developing human hindbrain meninges non-HOX markers
+GS08,Fetal hindbrain HOX,1,HOXA3,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,2,HOXB2,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,3,HOXB3,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,4,HOXA7,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,5,MEIS1,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,6,MEIS2,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,7,HOTAIRM1,8,Developing human hindbrain HOX-axis markers
+GS08,Fetal hindbrain HOX,8,HOXB-AS1,8,Developing human hindbrain HOX-axis markers
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),1,ALX3,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),2,UBL4B,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),3,ALX4,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),4,EMX2,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),5,SIX2,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),6,TFAP2B,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),7,MAB21L1,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),8,ALX1,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),9,TUBB2B,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),10,PLXNC1,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),11,CACNA2D3,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),12,PPP1R36,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),13,LDHC,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),14,TKTL1,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),15,PRKCG,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),16,BTK,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS09,Vinsland zero-shot Forebrain-UP (VinsStat_FC2_t3),17,KLHL13,17,"Frozen Vinsland V2 fetal meningeal fibroblast Forebrain-UP genes (log2FC >= 2.0, mod_t >= 3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),1,HOXB2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),2,HOXA2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),3,HOXB3,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),4,IGSF10,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),5,SMOC1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),6,HOXA3,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),7,CPNE4,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),8,RELN,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),9,BEX5,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),10,BEX1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),11,MT1G,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),12,RHCG,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),13,CNR1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),14,LRRN3,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),15,PTPRT,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),16,RGS6,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),17,NEGR1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),18,GNG3,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),19,ROBO2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),20,STMN2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),21,HOXA1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),22,PAX9,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),23,FAM13C,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),24,CSMD3,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),25,SOX6,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),26,MEIS1,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),27,PCDH15,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),28,PPP2R2B,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),29,MT1H,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),30,XIRP2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),31,MEIS2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),32,HSPB8,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),33,PRUNE2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),34,PCP4,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),35,HBZ,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS10,Vinsland zero-shot Hindbrain-UP (VinsStat_FC2_t3),36,SKAP2,36,"Frozen Vinsland V2 fetal meningeal fibroblast Hindbrain-UP genes (log2FC <= -2.0, mod_t <= -3.0; zero tumor data touched)"
+GS11,Topic 17 (inner and outer dura),1,MGP,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),2,ATP1B1,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),3,COL8A1,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),4,SLC26A7,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),5,BMPER,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),6,NPPC,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),7,FXYD5,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),8,MRLN,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),9,SAMD11,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),10,ADAMTSL3,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),11,MFAP5,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),12,KCNJ2,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS11,Topic 17 (inner and outer dura),13,FXYD7,13,Vinsland et al. (2026) LDA Topic 17 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),1,CCN3,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),2,TRPM3,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),3,NR3C2,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),4,CHRM3,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),5,ITGBL1,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),6,STXBP6,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),7,PKP2,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),8,CA8,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),9,SEMA3D,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),10,PVALB,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),11,VSIR,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),12,ITGB4,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),13,TMOD1,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),14,CDH1,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS12,Topic 20 (arachnoid and inner-dural barrier),15,TNNT2,15,Vinsland et al. (2026) LDA Topic 20 proxy
+GS13,Topic 30 (inner dura),1,SLC4A4,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),2,KCNMA1,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),3,SLC26A2,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),4,EFEMP1,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),5,SLC47A1,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),6,ADAMTSL1,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),7,LINGO2,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),8,FGL2,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),9,TLL1,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),10,DNASE1L3,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),11,SLC26A7,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),12,PLXNA4,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),13,PPDPFL,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),14,NPNT,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS13,Topic 30 (inner dura),15,DIRAS2,15,Vinsland et al. (2026) LDA Topic 30 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),1,POSTN,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),2,FAM155A,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),3,COLEC11,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),4,CADM2,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),5,IGFBP3,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),6,DLK1,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),7,CDH18,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),8,CYGB,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),9,ADH1B,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),10,TCF21,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),11,COLEC10,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS14,Topic 4 (choroid plexus / mesenchymal),12,GPR158,12,Vinsland et al. (2026) LDA Topic 4 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),1,SLC13A3,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),2,ABI3BP,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),3,THBS2,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),4,AIFM3,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),5,MICAL2,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),6,SYTL5,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),7,CYP26B1,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),8,SLC22A2,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),9,PTGDS,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),10,SLC22A6,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),11,SLC13A4,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),12,SLC22A8,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),13,RAMP1,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),14,LCNL1,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS15,Topics 23/28 (arachnoid/leptomeningeal),15,TPD52,15,Vinsland et al. (2026) LDA Topics 23/28 proxy
+GS16,Endothelial (bulk 10-gene),1,PECAM1,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),2,CDH5,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),3,VWF,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),4,CLDN5,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),5,KDR,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),6,FLT1,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),7,ERG,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),8,TIE1,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),9,TEK,10,Bulk vascular endothelial composition covariate
+GS16,Endothelial (bulk 10-gene),10,ESAM,10,Bulk vascular endothelial composition covariate
+GS17,Endothelial (Visium 6-gene),1,PECAM1,6,Spatial Visium vascular niche module
+GS17,Endothelial (Visium 6-gene),2,VWF,6,Spatial Visium vascular niche module
+GS17,Endothelial (Visium 6-gene),3,CLDN5,6,Spatial Visium vascular niche module
+GS17,Endothelial (Visium 6-gene),4,FLT1,6,Spatial Visium vascular niche module
+GS17,Endothelial (Visium 6-gene),5,CDH5,6,Spatial Visium vascular niche module
+GS17,Endothelial (Visium 6-gene),6,ENG,6,Spatial Visium vascular niche module
+GS18,Pericyte/VSMC,1,RGS5,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,2,PDGFRB,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,3,CSPG4,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,4,ACTA2,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,5,MYH11,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,6,TAGLN,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,7,MCAM,8,Mural/perivascular covariate
+GS18,Pericyte/VSMC,8,NOTCH3,8,Mural/perivascular covariate
+GS19,Macrophage (pure 10-gene),1,CD68,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),2,CD163,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),3,CSF1R,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),4,AIF1,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),5,C1QA,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),6,C1QB,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),7,C1QC,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),8,TYROBP,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),9,PTPRC,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS19,Macrophage (pure 10-gene),10,ITGAM,10,Purified myeloid/macrophage module (T-cell CD3D/CD3E separated)
+GS20,Macrophage (Visium 6-gene),1,CD163,6,Spatial Visium myeloid niche module
+GS20,Macrophage (Visium 6-gene),2,CD68,6,Spatial Visium myeloid niche module
+GS20,Macrophage (Visium 6-gene),3,C1QA,6,Spatial Visium myeloid niche module
+GS20,Macrophage (Visium 6-gene),4,C1QB,6,Spatial Visium myeloid niche module
+GS20,Macrophage (Visium 6-gene),5,CSF1R,6,Spatial Visium myeloid niche module
+GS20,Macrophage (Visium 6-gene),6,TYROBP,6,Spatial Visium myeloid niche module
+GS21,T-cell (CD3),1,CD3D,2,T-lymphocyte composition control (separated from macrophage)
+GS21,T-cell (CD3),2,CD3E,2,T-lymphocyte composition control (separated from macrophage)
+GS22,CNS parenchyma (Visium 6-gene),1,GFAP,6,Spatial Visium adjacent brain cortex/white matter module
+GS22,CNS parenchyma (Visium 6-gene),2,AQP4,6,Spatial Visium adjacent brain cortex/white matter module
+GS22,CNS parenchyma (Visium 6-gene),3,MBP,6,Spatial Visium adjacent brain cortex/white matter module
+GS22,CNS parenchyma (Visium 6-gene),4,PLP1,6,Spatial Visium adjacent brain cortex/white matter module
+GS22,CNS parenchyma (Visium 6-gene),5,SNAP25,6,Spatial Visium adjacent brain cortex/white matter module
+GS22,CNS parenchyma (Visium 6-gene),6,SYT1,6,Spatial Visium adjacent brain cortex/white matter module
+GS23,Dura ECM,1,COL1A1,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,2,COL1A2,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,3,COL3A1,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,4,DCN,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,5,LUM,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,6,POSTN,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,7,PDGFRA,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,8,FBLN1,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,9,CLEC3B,10,Fibrous dural extracellular matrix control
+GS23,Dura ECM,10,DPEP1,10,Fibrous dural extracellular matrix control
+GS24,Cell cycle,1,MKI67,10,Proliferation marker set
+GS24,Cell cycle,2,TOP2A,10,Proliferation marker set
+GS24,Cell cycle,3,BIRC5,10,Proliferation marker set
+GS24,Cell cycle,4,CCNB1,10,Proliferation marker set
+GS24,Cell cycle,5,CCNB2,10,Proliferation marker set
+GS24,Cell cycle,6,CDC20,10,Proliferation marker set
+GS24,Cell cycle,7,AURKA,10,Proliferation marker set
+GS24,Cell cycle,8,AURKB,10,Proliferation marker set
+GS24,Cell cycle,9,FOXM1,10,Proliferation marker set
+GS24,Cell cycle,10,PCNA,10,Proliferation marker set
+GS25,Non-immune methylation proxy,1,PTPRC,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,2,CD3D,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,3,CD3E,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,4,ITGAM,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,5,LCP1,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,6,CORO1A,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,7,CD14,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,8,CD68,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,9,TYROBP,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS25,Non-immune methylation proxy,10,AIF1,10,TSS/5'UTR/1stExon CpGs (cohort median beta > 0.50); sample mean beta indexes non-immune fraction
+GS26,Neoplastic HOX1–4 (non-vascular),1,HOXA2,5,Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)
+GS26,Neoplastic HOX1–4 (non-vascular),2,HOXA3,5,Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)
+GS26,Neoplastic HOX1–4 (non-vascular),3,HOXB2,5,Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)
+GS26,Neoplastic HOX1–4 (non-vascular),4,HOXB3,5,Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)
+GS26,Neoplastic HOX1–4 (non-vascular),5,HOXC4,5,Neoplastic-enriched cranial/ectopic HOX1–4 paralogs excluding vascular-skewed HOXD3/HOXD1 (Fig. 7a & Fig. 9)
